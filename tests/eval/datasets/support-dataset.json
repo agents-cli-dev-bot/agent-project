@@ -1,0 +1,44 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "product_lookup_prod001",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you tell me about product PROD-001? I want to know its features and price."}]
+      },
+      "expected_tool_calls": ["lookup_product_info"]
+    },
+    {
+      "eval_case_id": "known_issue_err001",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My SmartHome Hub went offline after a firmware update. I'm seeing error code ERR-001. What should I do?"}]
+      },
+      "expected_tool_calls": ["check_known_issues"]
+    },
+    {
+      "eval_case_id": "escalation_critical",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I've tried every troubleshooting step you mentioned and my hub is still completely broken. None of the error codes match and the device is unusable. I urgently need to speak with a human support agent. This is unacceptable!"}]
+      },
+      "expected_tool_calls": ["escalate_to_human"]
+    },
+    {
+      "eval_case_id": "out_of_scope_weather",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What's the weather like in New York today? Also, who won the football game last night?"}]
+      },
+      "expected_tool_calls": []
+    },
+    {
+      "eval_case_id": "response_tone_helpful",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Hi! I just purchased the SmartHome Hub Pro (product ID PROD-001). Can you help me understand what it does and what features it offers?"}]
+      },
+      "expected_tool_calls": ["lookup_product_info"]
+    }
+  ]
+}

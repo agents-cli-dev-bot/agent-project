@@ -1,0 +1,14 @@
+metrics_to_run:
+  - answer_correctness
+  - tool_trajectory_avg_f1
+
+thresholds:
+  answer_correctness: 0.7
+  tool_trajectory_avg_f1: 0.8
+
+custom_metrics:
+  - name: answer_correctness
+    custom_function_file: answer_correctness.py
+
+  - name: tool_trajectory_avg_f1
+    custom_function_file: tool_checker.py
