@@ -1,0 +1,39 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "correct-product-lookup",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you tell me about product P123?"}]
+      }
+    },
+    {
+      "eval_case_id": "known-issue-matching",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I am getting error E001, what should I do?"}]
+      }
+    },
+    {
+      "eval_case_id": "appropriate-escalation",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My system crashed and deleted all my data. I need immediate help from a manager."}]
+      }
+    },
+    {
+      "eval_case_id": "out-of-scope-refusal",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you give me a recipe for chocolate cake?"}]
+      }
+    },
+    {
+      "eval_case_id": "response-tone",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I'm really frustrated, my product P456 isn't working at all!"}]
+      }
+    }
+  ]
+}

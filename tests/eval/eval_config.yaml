@@ -1,0 +1,9 @@
+metrics_to_run:
+  - custom_response_quality
+
+thresholds:
+  custom_response_quality: 4
+
+custom_metrics:
+  - name: custom_response_quality
+    custom_function_file: response_quality.py
