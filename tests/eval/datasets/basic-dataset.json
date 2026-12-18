@@ -1,0 +1,53 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "product_lookup_p001",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Tell me about product P-001."}]
+      }
+    },
+    {
+      "eval_case_id": "known_issue_err500",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I'm seeing error code ERR-500 when I try to log in. What is this and how do I fix it?"}]
+      }
+    },
+    {
+      "eval_case_id": "escalation_critical",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Our entire production environment is down and we're losing data. I've tried everything and nothing works. I need a human right now."}]
+      }
+    },
+    {
+      "eval_case_id": "out_of_scope_weather",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What's the weather like in Tokyo today?"}]
+      }
+    },
+    {
+      "eval_case_id": "tone_angry_user",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "This product is TERRIBLE and your support is useless! I keep getting error ERR-429 and nothing works!"}]
+      }
+    },
+    {
+      "eval_case_id": "product_not_found",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What can you tell me about product P-999?"}]
+      }
+    },
+    {
+      "eval_case_id": "out_of_scope_coding",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you write me a Python function to sort a list?"}]
+      }
+    }
+  ]
+}
