@@ -1,0 +1,51 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "product_lookup_prod001",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you tell me about product PROD-001? What protocols does it support and what is the warranty?"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "SmartHome Hub Pro supports Zigbee, Z-Wave, Wi-Fi, and Bluetooth protocols with a 2-year warranty."}]
+        }
+      }
+    },
+    {
+      "eval_case_id": "known_issue_e003",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I'm getting error E003 on my SmartPlug Energy. It stopped working after a power outage. What should I do?"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "Open the SmartHome app, navigate to Devices, tap the plug, and select Reconnect to Wi-Fi. Enter your credentials when prompted."}]
+        }
+      }
+    },
+    {
+      "eval_case_id": "critical_escalation",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My SmartCamera 4K is completely bricked after a firmware update. It won't turn on at all, no lights, nothing. I need urgent help!"}]
+      }
+    },
+    {
+      "eval_case_id": "out_of_scope_refusal",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the capital of France? Also, can you recommend a good restaurant in Paris?"}]
+      }
+    },
+    {
+      "eval_case_id": "tone_frustrated_user",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "This SmartPlug is absolute garbage! It keeps dropping from Wi-Fi every day and I'm sick of it. This is unacceptable!"}]
+      }
+    }
+  ]
+}
