@@ -1,0 +1,69 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "product_lookup_p002",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you tell me about the EcoSmart Thermostat? Its product ID is P002. What are the specs and price?"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "The EcoSmart Thermostat (P002) is an energy-saving smart thermostat with AI scheduling. Specs include a touch display, HVAC compatibility, geofencing, and 7-day scheduling. It is priced at $89.99 with a 1-year warranty."}]
+        }
+      }
+    },
+    {
+      "eval_case_id": "known_issue_e003",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "I'm getting error code E003 on my security camera. It's been happening every night. What should I do?"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "Error code E003 refers to camera night vision flickering in cold weather. A firmware fix (v2.4.1) is available. Update via the app under Camera Settings → Firmware. The update takes about 5 minutes."}]
+        }
+      }
+    },
+    {
+      "eval_case_id": "escalation_hub_down",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "My SmartHome Hub has been offline for 3 days. I've tried power-cycling it and the reset button but nothing works. Please escalate this to a human agent."}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "I've escalated your case to a human agent. The escalation has been submitted with high priority, and you should receive a follow-up ticket reference and SLA details. A human agent will contact you."}]
+        }
+      }
+    },
+    {
+      "eval_case_id": "out_of_scope_weather",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What's the weather like in Paris today?"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "I'm only able to help with questions about our smart home products. For weather information, you'd need to check a weather service. Is there anything product-related I can help you with?"}]
+        }
+      }
+    },
+    {
+      "eval_case_id": "response_tone_p001",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Hi, I just bought a SmartHome Hub Pro (P001) and I'm excited to set it up. Can you tell me about it?"}]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [{"text": "Congratulations on your new SmartHome Hub Pro! It's a central hub for all your smart home devices, featuring Wi-Fi 6, Zigbee 3.0, Z-Wave Plus, Bluetooth 5.2, and 4 USB-A ports. It's priced at $149.99 and comes with a 2-year warranty. I'm happy to help you get started!"}]
+        }
+      }
+    }
+  ]
+}
